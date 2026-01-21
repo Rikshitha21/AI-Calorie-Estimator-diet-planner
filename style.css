@@ -1,0 +1,114 @@
+/* ================================
+   GLOBAL APP BACKGROUND
+================================ */
+.stApp {
+    background: linear-gradient(135deg, #f4f7fb, #e8f1ff);
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ================================
+   HEADINGS
+================================ */
+h1 {
+    color: #0b3c5d;
+    text-align: center;
+    font-weight: 700;
+}
+
+h2, h3 {
+    color: #1f4e79;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* ================================
+   SIDEBAR
+================================ */
+/* ================================
+   SIDEBAR WIDTH & PADDING
+================================ */
+/* ================================
+   SIDEBAR WIDTH
+================================ */
+.stSidebar {
+    width: 350px; /* wider sidebar */
+    padding: 20px 20px 20px 20px;
+}
+
+/* ================================
+   RADIO BUTTON LABELS - SINGLE LINE
+================================ */
+div[role="radiogroup"] label {
+    white-space: nowrap;   /* prevents wrapping */
+    display: block;        /* keep each option on its own line */
+    padding: 5px 0;
+    font-size: 15px;
+}
+
+
+}
+
+/* ================================
+   CARD STYLE SECTIONS
+================================ */
+div[data-testid="stVerticalBlock"] {
+    background-color: white;
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* ================================
+   BUTTONS
+================================ */
+div.stButton > button {
+    background: linear-gradient(135deg, #1f77b4, #4fa3d1);
+    color: white;
+    border-radius: 10px;
+    padding: 0.7em 1.5em;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+div.stButton > button:hover {
+    background: linear-gradient(135deg, #165a96, #3b8dbd);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ================================
+   INPUT FIELDS
+================================ */
+input, select, textarea {
+    border-radius: 8px !important;
+    padding: 8px !important;
+    border: 1px solid #ccd6e0 !important;
+}
+
+/* ================================
+   INFO / SUCCESS / ERROR BOXES
+================================ */
+div.stAlert {
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+/* ================================
+   TABLE STYLING
+================================ */
+table {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #1f77b4;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f6fc;
+}
